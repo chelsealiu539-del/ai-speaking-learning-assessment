@@ -1,0 +1,7 @@
+{
+  "name": "SpeakUp 5th Grade_Final Version",
+  "description": "A student-friendly speaking assessment tool for 5th graders using WIDA ELD standards to evaluate and improve English proficiency through real-time feedback.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
